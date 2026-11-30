@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+  <rect width="800" height="400" fill="#ffffff"/>
+  <!-- ground -->
+  <line x1="20" y1="322" x2="780" y2="322" stroke="#222" stroke-width="3"/>
+  <g stroke="#bbb" stroke-width="2" stroke-linecap="round">
+    <line x1="60" y1="335" x2="110" y2="335"/><line x1="300" y1="338" x2="340" y2="338"/>
+    <line x1="520" y1="335" x2="580" y2="335"/><line x1="690" y1="338" x2="730" y2="338"/>
+  </g>
+
+  <!-- STICKMAN (running right) -->
+  <g stroke="#111" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <circle cx="582" cy="138" r="22" fill="#fff"/>
+    <line x1="572" y1="160" x2="545" y2="240"/>
+    <polyline points="565,182 600,200 622,174"/>
+    <polyline points="562,186 530,205 512,236"/>
+    <polyline points="545,240 588,262 584,318"/>
+    <polyline points="545,240 522,282 478,286"/>
+  </g>
+  <!-- scared face -->
+  <circle cx="590" cy="133" r="3" fill="#111"/>
+  <ellipse cx="594" cy="148" rx="5" ry="6" fill="#111"/>
+  <!-- sweat drops -->
+  <path d="M556 118 q-6 10 0 14 q6 -4 0 -14z" fill="#3b9ae1"/>
+  <path d="M548 138 q-5 8 0 11 q5 -3 0 -11z" fill="#3b9ae1"/>
+  <!-- exclamation -->
+  <text x="610" y="105" font-family="Arial, sans-serif" font-weight="bold" font-size="40" fill="#e33">!</text>
+  <!-- speed lines -->
+  <g stroke="#999" stroke-width="3" stroke-linecap="round">
+    <line x1="470" y1="170" x2="420" y2="170"/>
+    <line x1="480" y1="200" x2="440" y2="200"/>
+    <line x1="460" y1="230" x2="410" y2="230"/>
+  </g>
+  <!-- dust -->
+  <g fill="none" stroke="#999" stroke-width="2.5">
+    <circle cx="465" cy="312" r="8"/><circle cx="448" cy="306" r="6"/><circle cx="436" cy="314" r="4"/>
+  </g>
+
+  <!-- DOG (chasing) -->
+  <g stroke="#111" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M200 255 Q250 240 302 248"/>
+    <path d="M202 254 Q180 230 168 204"/>
+    <polyline points="298,250 322,280 350,296"/>
+    <polyline points="292,252 308,288 326,312"/>
+    <polyline points="208,256 182,284 150,300"/>
+    <polyline points="214,258 198,292 176,314"/>
+    <path d="M302 248 L318 226"/>
+  </g>
+  <!-- dog head -->
+  <g stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M300 215 Q312 192 336 196 L372 204 Q380 208 372 214 L346 216 L372 228 Q376 236 366 236 L336 234 Q306 236 300 215z" fill="#fff"/>
+    <path d="M312 202 Q300 188 296 210 Q304 222 312 214z" fill="#111"/>
+  </g>
+  <!-- teeth -->
+  <g fill="#fff" stroke="#111" stroke-width="1.5">
+    <path d="M352 216 l4 6 l4 -6z"/><path d="M362 215 l3 5 l3 -5z"/>
+    <path d="M354 228 l4 -6 l4 6z"/>
+  </g>
+  <!-- angry eye -->
+  <circle cx="335" cy="207" r="3.5" fill="#111"/>
+  <line x1="328" y1="198" x2="342" y2="203" stroke="#111" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="374" cy="207" r="3" fill="#111"/>
+  <!-- bark -->
+  <text x="322" y="172" font-family="Arial, sans-serif" font-weight="bold" font-size="26" fill="#111">WOOF!</text>
+  <!-- dog speed lines -->
+  <g stroke="#999" stroke-width="3" stroke-linecap="round">
+    <line x1="140" y1="235" x2="95" y2="235"/>
+    <line x1="150" y1="262" x2="100" y2="262"/>
+    <line x1="135" y1="290" x2="90" y2="290"/>
+  </g>
+</svg>
